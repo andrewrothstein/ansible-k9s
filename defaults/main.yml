@@ -1,6 +1,6 @@
 ---
 # defaults file for k9s
-k9s_ver: v0.50.18
+k9s_ver: v0.51.0
 k9s_arch_map:
   armv7l: armv7
   aarch64: arm64
@@ -1201,3 +1201,25 @@ k9s_checksums:
     Windows_arm64: sha256:005bd1a54a52c914eb6cbf29403b572ab48e4345f0cb86614873ff56b9e80b0c
     # https://github.com/derailed/k9s/releases/download/v0.50.18/k9s_Windows_amd64.zip
     Windows_amd64: sha256:9d4e8672c4e55c04cb137475062bc88da7fc0878e04d53df181196449600da16
+  # https://github.com/derailed/k9s/releases/download/v0.51.0/checksums.sha256
+  v0.51.0:
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:9b8c0e8f461e5d33aeee43a67f5ef4aff646a008a786887b8266cbb153c610cc
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:7e8802c57c45a0cd389e8fc38472243fe4cf48d8ad5957e189ce370e19e5eda0
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Freebsd_arm64.tar.gz
+    Freebsd_arm64: sha256:7921d7aed585518f5ac0ebee06fe36623935e8730799506e0cda659359cf6888
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_armv7.tar.gz
+    Linux_armv7: sha256:9675b53e699557f451f1cafb1ddd6b315dc535febd16e200dae16af217ce0132
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_arm64.tar.gz
+    Linux_arm64: sha256:3ee05c82e5f9198928a4e86133608ba6a2c10a2244d6a7789e820f78319d640c
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:a5ff210b0684d75629175757a27cb209cc45958eb1b452cd4460d83b3d537b91
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_s390x.tar.gz
+    Linux_s390x: sha256:edf7fac3d8df79067c2bbbc44f8188e4af30cd7dc00e64ef0e3e227f691e2286
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_amd64.tar.gz
+    Linux_amd64: sha256:c3752ad51a5a4015a113819c4eeb6e55a4d0e4b8e652494797532f6fc8161dd7
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_arm64.zip
+    Windows_arm64: sha256:a61c11ac1e9c64e02ce852dd43b630abafda8f0a2c5fd46c752a39f0670a0244
+    # https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_amd64.zip
+    Windows_amd64: sha256:bba299f1877913979831543a008f2e104995d2ea4ac8f23d7f49c0444857d973
